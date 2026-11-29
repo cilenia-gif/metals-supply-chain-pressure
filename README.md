@@ -16,7 +16,7 @@ Does the New York Fed's Global Supply Chain Pressure Index (GSCPI) help forecast
 - What does help: oil prices are the most useful predictor in both designs (forecast gain +4.2% with the expanding window, Clark-West p = 0.034; +10.1% with the train/test split, p = 0.010). The model without the GSCPI beats the historical mean (+3.7% and +8.6%), although not the no-change forecast in the expanding window (+4.4% against the historical mean).
 
 
-Full results: `paper.pdf`. Recording: [`recording.mp4` or link].
+Full results: `paper.pdf`. Recording: [Watch the presentation](https://drive.google.com/file/d/1NPYnLYIiV5VPtNqT-l3jMO21W5DpPptO/view?usp=sharing).
 
 ## Repository structure
 
