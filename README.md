@@ -85,3 +85,5 @@ All series are used in transformed form (price relatives, log changes, lags).
 This project was developed with the assistance of the AI tool Claude (Anthropic). The AI was used to draft and explain code, debug errors, and suggest wording for certain descriptions and helped with interpretations of figures and tables. The research question, data selection, modelling choices and final interpretations were decided by the author. All code was reviewed, adapted and run by the author, who takes full responsibility for the content.
 
 In addition, the lecture notes and course materials of Advanced Data Analytics (HEC Lausanne, Autumn 2026) were used as a reference for the methods and as inspiration for parts of the code.
+
+Lastly, the AI tool Claude (Anthropic) was used as well to help developing the slides for the presentation used in the video. 
